@@ -6,15 +6,16 @@ namespace SequenceOfNumber
     {
         static void Main(string[] args)
         {
-            int currentNumber = 5;    
-            int step = 7;             
-            int maxNumber = 103;      
+            int startNumber = 5;
+            int step = 7;
+            int maxNumber = 103;
+            int currentNumber;
 
-            while (currentNumber <= maxNumber)
+            for (currentNumber = startNumber; currentNumber <= maxNumber; currentNumber += step)
             {
                 Console.Write($" {currentNumber} ");
-                currentNumber += step;
             }
         }
     }
 }
+
